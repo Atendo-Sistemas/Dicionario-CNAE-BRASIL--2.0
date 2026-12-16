@@ -1,0 +1,285 @@
+segmento,codigo_cnae,descricao_cnae,relevancia
+academia,9313100,Atividades de Condicionamento Físico,95
+advocacia,6911701,Serviços Advocatícios,95
+agencia de marketing,7311400,Agências de Publicidade,90
+agencia de marketing,7319003,Marketing Direto,90
+agencia de marketing,7319004,Consultoria em Publicidade,85
+agencia de publicidade,7311400,Agências de Publicidade,95
+agencia digital,7311400,Agências de Publicidade,85
+agencia digital,6201501,Desenvolvimento de Programas de Computador Sob Encomenda,80
+agencia digital,7319003,Marketing Direto,80
+agricultura,0115600,Cultivo de Soja,75
+agricultura,0111301,Cultivo de Arroz,70
+ar condicionado,4322302,"Instalação e Manutenção de Sistemas Centrais de Ar Condicionado, de Ventilação e Refrigeração",95
+armazenagem,5211799,"Depósitos de Mercadorias para Terceiros, Exceto Armazéns Gerais e Guarda Móveis",90
+armazenagem,5211701,Armazéns Gerais - Emissão de Warrant,85
+arquitetura,7111100,Serviços de Arquitetura,95
+artesanato,4789001,"Comércio Varejista de Suvenires, Bijuterias e Artesanatos",90
+artigos esportivos,4763602,Comércio Varejista de Artigos Esportivos,95
+assistencia tecnica celular,9512600,Reparação e Manutenção de Equipamentos de Comunicação,90
+assistencia tecnica computador,9511800,Reparação e Manutenção de Computadores e de Equipamentos Periféricos,95
+associação,9499500,Atividades Associativas Não Especificadas Anteriormente,90
+atacadista,4639701,Comércio Atacadista de Produtos Alimentícios em Geral,70
+atacadista,4691500,"Comércio Atacadista de Mercadorias em Geral, com Predominância de Produtos Alimentícios",70
+autoescola,8599601,Formação de Condutores,95
+autopecas,4530703,Comércio a Varejo de Peças e Acessórios Novos para Veículos Automotores,95
+autopecas,4530701,Comércio por Atacado de Peças e Acessórios Novos para Veículos Automotores,90
+avicultura,0155501,Criação de Frangos para Corte,95
+açougue,4722901,Comércio Varejista de Carnes - Açougues,95
+banho e tosa,9609208,Higiene e Embelezamento de Animais Domésticos,90
+banho e tosa,7500100,Atividades Veterinárias,75
+bar,5611204,"Bares e Outros Estabelecimentos Especializados em Servir Bebidas, sem Entretenimento",95
+bar,5611205,"Bares e Outros Estabelecimentos Especializados em Servir Bebidas, com Entretenimento",90
+barbearia,9602501,"Cabeleireiros, Manicure e Pedicure",95
+bicicletaria,4763603,Comércio Varejista de Bicicletas e Triciclos; Peças e Acessórios,95
+bicicletaria,9529104,"Reparação de Bicicletas, Triciclos e Outros Veículos Não Motorizados",85
+bijuterias,4789001,"Comércio Varejista de Suvenires, Bijuterias e Artesanatos",95
+borracharia,4520006,Serviços de Borracharia para Veículos Automotores,90
+borracharia,4530705,Comércio a Varejo de Pneumáticos e Câmaras de Ar,80
+boteco,5611204,"Bares e Outros Estabelecimentos Especializados em Servir Bebidas, sem Entretenimento",95
+boteco,5611205,"Bares e Outros Estabelecimentos Especializados em Servir Bebidas, com Entretenimento",85
+boutique,4781400,Comércio Varejista de Artigos do Vestuário e Acessórios,90
+buffet,5620102,Serviços de Alimentação para Eventos e Recepções - Bufê,95
+buffet,8230002,Casas de Festas e Eventos,80
+cafeteria,5611203,"Lanchonetes, Casas de Chá, de Sucos e Similares",90
+cama mesa e banho,4755503,"Comercio Varejista de Artigos de Cama, Mesa e Banho",95
+casa de festas,8230002,Casas de Festas e Eventos,95
+cerimonial,8230001,"Serviços de Organização de Feiras, Congressos, Exposições e Festas",90
+cervejaria,1113502,Fabricação de Cervejas e Chopes,95
+cervejaria,1113501,"Fabricação de Malte, Inclusive Malte Uísque",85
+chaveiro,9529102,Chaveiros,95
+chocolateria,4721104,"Comércio Varejista de Doces, Balas, Bombons e Semelhantes",85
+chocolateria,1093701,Fabricação de Produtos Derivados do Cacau e de Chocolates,80
+clínica de estética,9602502,Atividades de Estética e Outros Serviços de Cuidados com a Beleza,95
+clínica de imagem,8640205,"Serviços de Diagnóstico por Imagem com Uso de Radiação Ionizante, Exceto Tomografia",90
+clínica médica,8630503,Atividade Médica Ambulatorial Restrita a Consultas,90
+clínica médica,8630501,Atividade Médica Ambulatorial com Recursos para Realização de Procedimentos Cirúrgicos,85
+clínica médica,8630502,Atividade Médica Ambulatorial com Recursos para Realização de Exames Complementares,85
+clínica odontológica,8630504,Atividade Odontológica,95
+colchoaria,4754702,Comércio Varejista de Artigos de Colchoaria,95
+coleta de resíduos,3811400,Coleta de Resíduos Não Perigosos,95
+confecção,1412601,"Confecção de Peças de Vestuário, Exceto Roupas Íntimas e as Confeccionadas Sob Medida",95
+confecção,1412603,"Facção de Peças do Vestuário, Exceto Roupas Íntimas",85
+confeitaria,4721102,Padaria e Confeitaria com Predominância de Revenda,95
+confeitaria,1091102,Fabricação de Produtos de Padaria e Confeitaria com Predominância de Produção Própria,90
+construtora,4120400,Construção de Edifícios,95
+construtora,4110700,Incorporação de Empreendimentos Imobiliários,85
+construção civil,4120400,Construção de Edifícios,95
+construção civil,4299599,Outras Obras de Engenharia Civil Não Especificadas Anteriormente,80
+consultoria de ti,6204000,Consultoria em Tecnologia da Informação,95
+consultoria empresarial,7020400,"Atividades de Consultoria em Gestão Empresarial, Exceto Consultoria Técnica Específica",95
+contabilidade,6920601,Atividades de Contabilidade,95
+controle de pragas,8122200,Imunização e Controle de Pragas Urbanas,95
+cooperativa,9493600,Atividades de Organizações Associativas Ligadas à Cultura e à Arte,80
+corretora de seguros,6622300,"Corretores e Agentes de Seguros, de Planos de Previdência Complementar e de Saúde",95
+creche,8511200,Educação Infantil - Creche,95
+crossfit,9313100,Atividades de Condicionamento Físico,90
+cuidador de idosos,8800600,Serviços de Assistência Social sem Alojamento,90
+cuidador de idosos,8711505,Condomínios Residenciais para Idosos,85
+curso de idiomas,8593700,Ensino de Idiomas,95
+curso profissionalizante,8599604,Treinamento em Desenvolvimento Profissional e Gerencial,90
+curso profissionalizante,8592901,Ensino de Dança,80
+dedetização,8122200,Imunização e Controle de Pragas Urbanas,95
+delivery,5620104,Fornecimento de Alimentos Preparados Preponderantemente para Consumo Domiciliar,80
+delivery,5611201,Restaurantes e Similares,70
+delivery,5611203,"Lanchonetes, Casas de Chá, de Sucos e Similares",70
+dentista,8630504,Atividade Odontológica,95
+desenvolvimento de software,6201501,Desenvolvimento de Programas de Computador Sob Encomenda,95
+desenvolvimento de software,6202300,Desenvolvimento e Licenciamento de Programas de Computador Customizáveis,90
+desenvolvimento de software,6203100,Desenvolvimento e Licenciamento de Programas de Computador Não Customizáveis,85
+distribuidora de alimentos,4639701,Comércio Atacadista de Produtos Alimentícios em Geral,90
+distribuidora de alimentos,4637101,"Comércio Atacadista de Café Torrado, Moído e Solúvel",80
+distribuidora de bebidas,4635499,Comércio Atacadista de Bebidas Não Especificadas Anteriormente,95
+distribuidora de bebidas,4635403,Comércio Atacadista de Bebidas com Atividade de Fracionamento e Acondicionamento Associada,90
+doceria,4721104,"Comércio Varejista de Doces, Balas, Bombons e Semelhantes",90
+doceria,1091102,Fabricação de Produtos de Padaria e Confeitaria com Predominância de Produção Própria,80
+drogaria,4771701,"Comércio Varejista de Produtos Farmacêuticos, sem Manipulação de Fórmulas",95
+eletricista,4321500,Instalação e Manutenção Elétrica,95
+eletrodomésticos,4753900,Comércio Varejista Especializado de Eletrodomésticos e Equipamentos de Áudio e Vídeo,95
+empreiteira,4120400,Construção de Edifícios,90
+empreiteira,4299599,Outras Obras de Engenharia Civil Não Especificadas Anteriormente,85
+empresa de limpeza,8121400,Limpeza em Prédios e em Domicílios,95
+empresa de limpeza,8129000,Atividades de Limpeza Não Especificadas Anteriormente,85
+encanador,4322301,"Instalações Hidráulicas, Sanitárias e de Gás",95
+energia solar,4321500,Instalação e Manutenção Elétrica,85
+energia solar,3511501,Geração de Energia Elétrica,80
+energia solar,7112000,Serviços de Engenharia,75
+engenharia,7112000,Serviços de Engenharia,95
+equipamentos para escritório,4789007,Comércio Varejista de Equipamentos para Escritório,95
+escola,8513900,Ensino Fundamental,90
+escola,8512100,Educação Infantil - Préescola,85
+escola,8520100,Ensino Médio,85
+escritorio de advocacia,6911701,Serviços Advocatícios,95
+escritorio de contabilidade,6920601,Atividades de Contabilidade,95
+estacionamento,5223100,Estacionamento de Veículos,95
+estética,9602502,Atividades de Estética e Outros Serviços de Cuidados com a Beleza,95
+estética,9602501,"Cabeleireiros, Manicure e Pedicure",80
+faculdade,8532500,Educação Superior - Graduação e Pós Graduação,95
+faculdade,8531700,Educação Superior - Graduação,90
+farmácia,4771701,"Comércio Varejista de Produtos Farmacêuticos, sem Manipulação de Fórmulas",95
+farmácia,4771702,"Comércio Varejista de Produtos Farmacêuticos, com Manipulação de Fórmulas",90
+farmácia de manipulação,4771702,"Comércio Varejista de Produtos Farmacêuticos, com Manipulação de Fórmulas",95
+fazenda,0151201,Criação de Bovinos para Corte,70
+fazenda,0115600,Cultivo de Soja,70
+fazenda,0153901,Criação de Caprinos,70
+ferragens,4744001,Comércio Varejista de Ferragens e Ferramentas,95
+filmagem,5911101,Estúdios Cinematográficos,85
+filmagem,7420001,"Atividades de Produção de Fotografias, Exceto Aérea e Submarina",80
+fisioterapia,8650004,Atividades de Fisioterapia,95
+floricultura,4789002,Comércio Varejista de Plantas e Flores Naturais,95
+fonoaudiologia,8650006,Atividades de Fonoaudiologia,95
+fotografia,7420001,"Atividades de Produção de Fotografias, Exceto Aérea e Submarina",95
+frigorifico,1011201,Frigorífico - Abate de Bovinos,90
+frigorifico,1012101,Abate de Aves,85
+frigorifico,1013901,Fabricação de Produtos de Carne,80
+funerária,9603301,Gestão e Manutenção de Cemitérios,95
+funilaria,4520002,Serviços de Lanternagem Ou Funilaria e Pintura de Veículos Automotores,95
+gráfica,1811301,Impressão de Jornais,90
+gráfica,1812100,Impressão de Material de Segurança,85
+gráfica,1822999,"Serviços de Acabamentos Gráficos, Exceto Encadernação e Plastificação",80
+gás de cozinha,4784900,Comércio Varejista de Gás Liqüefeito de Petróleo (glp),95
+hamburgueria,5611203,"Lanchonetes, Casas de Chá, de Sucos e Similares",90
+hamburgueria,5611201,Restaurantes e Similares,80
+hidráulica,4322301,"Instalações Hidráulicas, Sanitárias e de Gás",95
+hipermercado,4711301,"Comércio Varejista de Mercadorias em Geral, com Predominância de Produtos Alimentícios Hipermercados",95
+hipermercado,4711302,"Comércio Varejista de Mercadorias em Geral, com Predominância de Produtos Alimentícios - Supermercados",80
+home care,8712300,Atividades de Fornecimento de Infraestrutura de Apoio e Assistência a Paciente no Domicílio,85
+home care,8800600,Serviços de Assistência Social sem Alojamento,80
+hortifruti,4724500,Comércio Varejista de Hortifrutigranjeiros,95
+hospedagem de sites,6311900,"Tratamento de Dados, Provedores de Serviços de Aplicação e Serviços de Hospedagem na Internet",95
+hospital,8610101,"Atividades de Atendimento Hospitalar, Exceto Pronto Socorro e Unidades para Atendimento a Urgências",95
+hospital,8610102,Atividades de Atendimento em Pronto Socorro e Unidades Hospitalares para Atendimento a Urgências,90
+hotel,5510801,Hotéis,95
+hotel,5510802,Apart Hotéis,85
+igreja,9491000,Atividades de Organizações Religiosas Ou Filosóficas,95
+imobiliária,6821801,Corretagem na Compra e Venda e Avaliação de Imóveis,95
+imobiliária,6822600,Gestão e Administração da Propriedade Imobiliaria,90
+imobiliária,6821802,Corretagem no Aluguel de Imóveis,85
+incorporadora,4110700,Incorporação de Empreendimentos Imobiliários,95
+indústria de alimentos,1099605,"Fabricação de Produtos para Infusão (chá, Mate, Etc.)",75
+indústria de alimentos,1013901,Fabricação de Produtos de Carne,70
+indústria de alimentos,1031700,Fabricação de Conservas de Frutas,70
+indústria de cosméticos,2063100,"Fabricação de Cosméticos, Produtos de Perfumaria e de Higiene Pessoal",95
+indústria de móveis,3101200,Fabricação de Móveis com Predominância de Madeira,95
+indústria de móveis,3102100,Fabricação de Móveis com Predominância de Metal,85
+indústria plástica,2229303,"Fabricação de Artefatos de Material Plástico para Uso na Construção, Exceto Tubos e Acessórios",85
+indústria plástica,2222600,Fabricação de Embalagens de Material Plástico,80
+indústria têxtil,1311100,Preparação e Fiação de Fibras de Algodão,85
+indústria têxtil,1321900,Tecelagem de Fios de Algodão,80
+instalação elétrica,4321500,Instalação e Manutenção Elétrica,95
+jardinagem,8130300,Atividades Paisagísticas,95
+joalheria,4783101,Comércio Varejista de Artigos de Joalheria,95
+laboratório de análises,8640202,Laboratórios Clínicos,95
+lanchonete,5611203,"Lanchonetes, Casas de Chá, de Sucos e Similares",95
+laticinio,1052000,Fabricação de Laticínios,95
+laticinio,4721103,Comércio Varejista de Laticínios e Frios,85
+lava jato,4520005,"Serviços de Lavagem, Lubrificação e Polimento de Veículos Automotores",95
+lavanderia,9601701,Lavanderias,95
+livraria,4761001,Comércio Varejista de Livros,95
+locadora de veículos,7711000,Locação de Automóveis sem Condutor,95
+logística,5250803,"Agenciamento de Cargas, Exceto para o Transporte Marítimo",90
+logística,5211799,"Depósitos de Mercadorias para Terceiros, Exceto Armazéns Gerais e Guarda Móveis",80
+logística,4930202,"Transporte Rodoviário de Carga, Exceto Produtos Perigosos e Mudanças, Intermunicipal, Interestadual e Internacional",80
+loja de armas,4789009,Comércio Varejista de Armas e Munições,95
+loja de baterias,4530703,Comércio a Varejo de Peças e Acessórios Novos para Veículos Automotores,80
+loja de bebidas,4723700,Comércio Varejista de Bebidas,95
+loja de brinquedos,4763601,Comércio Varejista de Brinquedos e Artigos Recreativos,95
+loja de calçados,4782201,Comércio Varejista de Calçados,95
+loja de celulares,4752100,Comércio Varejista Especializado de Equipamentos de Telefonia e Comunicação,95
+loja de conveniência,4712100,"Comércio Varejista de Mercadorias em Geral, com Predominância de Produtos Alimentícios - Minimercados, Mercearias e Armazéns",80
+loja de conveniência,4731800,Comércio Varejista de Combustíveis para Veículos Automotores,70
+loja de cosméticos,4772500,"Comércio Varejista de Cosméticos, Produtos de Perfumaria e de Higiene Pessoal",95
+loja de eletrônicos,4753900,Comércio Varejista Especializado de Eletrodomésticos e Equipamentos de Áudio e Vídeo,85
+loja de eletrônicos,4751201,Comércio Varejista Especializado de Equipamentos e Suprimentos de Informática,80
+loja de eletrônicos,4752100,Comércio Varejista Especializado de Equipamentos de Telefonia e Comunicação,80
+loja de informática,4751201,Comércio Varejista Especializado de Equipamentos e Suprimentos de Informática,95
+loja de instrumentos musicais,4756300,Comércio Varejista Especializado de Instrumentos Musicais e Acessórios,95
+loja de móveis,4754701,Comércio Varejista de Móveis,95
+loja de pesca e camping,4763604,"Comércio Varejista de Artigos de Caça, Pesca e Camping",95
+loja de pneus,4530705,Comércio a Varejo de Pneumáticos e Câmaras de Ar,95
+loja de roupas,4781400,Comércio Varejista de Artigos do Vestuário e Acessórios,95
+loja de suplementos,4729699,Comércio Varejista de Produtos Alimentícios em Geral Ou Especializado em Produtos Alimentícios Não Especificados Anteriormente,85
+loja de suplementos,4771701,"Comércio Varejista de Produtos Farmacêuticos, sem Manipulação de Fórmulas",60
+loja de tintas,4741500,Comércio Varejista de Tintas e Materiais para Pintura,95
+manicure,9602501,"Cabeleireiros, Manicure e Pedicure",95
+marcenaria,3101200,Fabricação de Móveis com Predominância de Madeira,85
+marcenaria,1622699,Fabricação de Outros Artigos de Carpintaria para Construção,85
+marmita,5620104,Fornecimento de Alimentos Preparados Preponderantemente para Consumo Domiciliar,95
+marmita,5620101,Fornecimento de Alimentos Preparados Preponderantemente para Empresas,85
+material de construção,4744099,Comércio Varejista de Materiais de Construção em Geral,95
+material de construção,4744005,Comércio Varejista de Materiais de Construção Não Especificados Anteriormente,90
+material de construção,4744001,Comércio Varejista de Ferragens e Ferramentas,80
+mercearia,4712100,"Comércio Varejista de Mercadorias em Geral, com Predominância de Produtos Alimentícios - Minimercados, Mercearias e Armazéns",95
+metalurgica,2543800,Fabricação de Ferramentas,85
+metalurgica,2512800,Fabricação de Esquadrias de Metal,80
+metalurgica,2599399,Fabricação de Outros Produtos de Metal Não Especificados Anteriormente,75
+minimercado,4712100,"Comércio Varejista de Mercadorias em Geral, com Predominância de Produtos Alimentícios - Minimercados, Mercearias e Armazéns",95
+motel,5510803,Motéis,95
+motoboy,5320202,Serviços de Entrega Rápida,90
+motoboy,4930201,"Transporte Rodoviário de Carga, Exceto Produtos Perigosos e Mudanças, Municipal",75
+mudanças,4930204,Transporte Rodoviário de Mudanças,95
+máquinas agrícolas,4661300,"Comércio Atacadista de Máquinas, Aparelhos e Equipamentos para Uso Agropecuário; Partes e Peças",90
+máquinas agrícolas,2833000,"Fabricação de Máquinas e Equipamentos para a Agricultura e Pecuária, Peças e Acessórios, Exceto para Irrigação",85
+nutricionista,8650002,Atividades de Profissionais da Nutrição,95
+oficina mecânica,4520001,Serviços de Manutenção e Reparação Mecânica de Veículos Automotores,95
+ong,9499500,Atividades Associativas Não Especificadas Anteriormente,85
+organização de eventos,8230001,"Serviços de Organização de Feiras, Congressos, Exposições e Festas",95
+organização de eventos,8230002,Casas de Festas e Eventos,90
+padaria,4721102,Padaria e Confeitaria com Predominância de Revenda,95
+padaria,1091102,Fabricação de Produtos de Padaria e Confeitaria com Predominância de Produção Própria,90
+padaria,1091101,Fabricação de Produtos de Panificação Industrial,70
+papelaria,4761003,Comércio Varejista de Artigos de Papelaria,95
+pecuária,0151201,Criação de Bovinos para Corte,90
+pecuária,0153901,Criação de Caprinos,85
+peixaria,4722902,Peixaria,95
+perfumaria,4772500,"Comércio Varejista de Cosméticos, Produtos de Perfumaria e de Higiene Pessoal",95
+pet shop,4789004,Comércio Varejista de Animais Vivos e de Artigos e Alimentos para Animais de Estimação,95
+pet shop,7500100,Atividades Veterinárias,70
+piercing,9609206,Serviços de Tatuagem e Colocação de Piercing,90
+pilates,9313100,Atividades de Condicionamento Físico,90
+pilates,8650004,Atividades de Fisioterapia,75
+pintura predial,4330404,Serviços de Pintura de Edifícios em Geral,95
+piscicultura,0322101,Criação de Peixes em Água Doce,95
+pizzaria,5611201,Restaurantes e Similares,90
+pizzaria,5611203,"Lanchonetes, Casas de Chá, de Sucos e Similares",75
+portaria,8011102,Serviços de Adestramento de Cães de Guarda,90
+portaria,8111700,"Serviços Combinados para Apoio a Edifícios, Exceto Condomínios Prediais",80
+posto de combustível,4731800,Comércio Varejista de Combustíveis para Veículos Automotores,95
+posto de gasolina,4731800,Comércio Varejista de Combustíveis para Veículos Automotores,95
+pousada,5510801,Hotéis,85
+pousada,5590603,Pensões(alojamento),85
+produtos naturais,4729699,Comércio Varejista de Produtos Alimentícios em Geral Ou Especializado em Produtos Alimentícios Não Especificados Anteriormente,90
+provedor de internet,6190601,Provedores de Acesso Às Redes de Comunicações,95
+pré-escola,8512100,Educação Infantil - Préescola,95
+psicologia,8650003,Atividades de Psicologia e Psicanálise,95
+reciclagem,3839499,Recuperação de Materiais Não Especificados Anteriormente,90
+reciclagem,3811400,Coleta de Resíduos Não Perigosos,80
+relojoaria,4783102,Comércio Varejista de Artigos de Relojoaria,95
+restaurante,5611201,Restaurantes e Similares,95
+revenda agrícola,4623109,Comércio Atacadista de Alimentos para Animais,85
+revenda agrícola,4789004,Comércio Varejista de Animais Vivos e de Artigos e Alimentos para Animais de Estimação,60
+sacolão,4724500,Comércio Varejista de Hortifrutigranjeiros,90
+salão de beleza,9602501,"Cabeleireiros, Manicure e Pedicure",95
+segurança privada,8011101,Atividades de Vigilância e Segurança Privada,95
+serralheria,2542000,"Fabricação de Artigos de Serralheria, Exceto Esquadrias",95
+sex shop,4789099,Comércio Varejista de Outros Produtos Não Especificados Anteriormente,80
+sindicato,9420100,Atividades de Organizações Sindicais,95
+software house,6201501,Desenvolvimento de Programas de Computador Sob Encomenda,95
+software house,6202300,Desenvolvimento e Licenciamento de Programas de Computador Customizáveis,90
+sorveteria,5611203,"Lanchonetes, Casas de Chá, de Sucos e Similares",80
+sorveteria,1053800,Fabricação de Sorvetes e Outros Gelados Comestíveis,75
+sorveteria,4721104,"Comércio Varejista de Doces, Balas, Bombons e Semelhantes",60
+suinocultura,0154700,Criação de Suínos,95
+supermercado,4711302,"Comércio Varejista de Mercadorias em Geral, com Predominância de Produtos Alimentícios - Supermercados",95
+supermercado,4711301,"Comércio Varejista de Mercadorias em Geral, com Predominância de Produtos Alimentícios Hipermercados",85
+suporte de ti,6209100,"Suporte Técnico, Manutenção e Outros Serviços em Tecnologia da Informação",95
+tabacaria,4729602,Comércio Varejista de Mercadorias em Lojas de Conveniência,90
+tatuagem,9609206,Serviços de Tatuagem e Colocação de Piercing,95
+terraplenagem,4313400,Obras de Terraplenagem,95
+transportadora,4930202,"Transporte Rodoviário de Carga, Exceto Produtos Perigosos e Mudanças, Intermunicipal, Interestadual e Internacional",95
+transportadora,4930201,"Transporte Rodoviário de Carga, Exceto Produtos Perigosos e Mudanças, Municipal",90
+utilidades domésticas,4759899,Comércio Varejista de Outros Artigos de Uso Pessoal e Doméstico Não Especificados Anteriormente,90
+veterinária,7500100,Atividades Veterinárias,95
+vidraçaria,4743100,Comércio Varejista de Vidros,85
+vidraçaria,4330402,"Instalação de Portas, Janelas, Tetos, Divisórias e Armários Embutidos de Qualquer Material",75
+ótica,4774100,Comércio Varejista de Artigos de Óptica,95

@@ -1,0 +1,18 @@
+{
+  "fonte_oficial": "IBGE API CNAE subclasses (consulta em 2026-12-16)",
+  "total_subclasses": 1332,
+  "secoes": 21,
+  "divisoes": 87,
+  "grupos": 283,
+  "classes": 671,
+  "total_termos": 10240,
+  "termos_unicos": 5586,
+  "segmentos_curados": 193,
+  "por_tipo": {
+    "nome_oficial": 1332,
+    "palavra_chave": 8613,
+    "sinonimo_segmento": 283,
+    "sinonimo": 12
+  },
+  "media_termos_por_cnae": 7.7
+}
